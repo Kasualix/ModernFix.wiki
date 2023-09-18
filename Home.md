@@ -1,1 +1,1 @@
-Welcome to the ModernFix wiki!
+欢迎来到现代化修复 Wiki！如果你的游戏体验与原版 MC 相比出现任何行为上的变化，请查看[常见问题](https://github.com/Kasualix/ModernFix/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)。
